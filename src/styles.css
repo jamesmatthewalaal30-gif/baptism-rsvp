@@ -57,6 +57,10 @@ h1 { margin: 14px 0 0; color: #2b4d70; font-family: "Playfair Display", Georgia,
 .primary-button:disabled { cursor: wait; opacity: .65; }
 .hero-button { margin-top: 24px; }
 .section { padding: 92px 20px; text-align: center; }
+.baby-photos { background: rgba(251,251,248,.82); }
+.baby-photo-grid { display: grid; width: min(100%, 900px); grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: center; gap: clamp(16px, 3vw, 30px); margin: 36px auto 0; }
+.baby-photo-card { overflow: hidden; margin: 0; border: 1px solid #b9cad9; padding: 8px; background: rgba(255,255,255,.9); box-shadow: 0 12px 30px rgba(57,86,116,.1); }
+.baby-photo-card img { display: block; width: 100%; height: auto; }
 .details { position: relative; overflow: hidden; background-color: rgba(238,243,247,.52); background-image: radial-gradient(circle at 8% 18%, rgba(97,133,170,.08) 0 1px, transparent 1.5px), radial-gradient(circle at 92% 78%, rgba(97,133,170,.08) 0 1px, transparent 1.5px), linear-gradient(135deg, rgba(255,255,255,.2), transparent 55%); background-size: 18px 18px, 18px 18px, auto; }
 .ornament-divider { display: flex; width: 110px; align-items: center; justify-content: center; gap: 9px; margin: 12px auto 0; color: #7291ae; font-size: 10px; }
 .ornament-divider::before, .ornament-divider::after { width: 38px; height: 1px; background: #b2c2d1; content: ""; }
@@ -150,6 +154,8 @@ footer .footer-date { margin-top: 6px; color: #7a8a9b; font-family: "DM Sans", s
   .welcome-intro { padding: 34px 22px; }
   .eyebrow { font-size: 9px; letter-spacing: .18em; }
   .section { padding: 70px 18px; }
+  .baby-photo-grid { grid-template-columns: 1fr; gap: 16px; margin-top: 26px; }
+  .baby-photo-card { width: min(100%, 440px); margin-inline: auto; }
   .event-cards { grid-template-columns: 1fr; gap: 12px; margin-top: 28px; }
   .event-card { min-height: 194px; }
   .attire-card { padding-inline: 16px; }

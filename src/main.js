@@ -50,6 +50,20 @@ function eventMarkup() {
         </div>
       </section>
 
+      <section class="baby-photos section" aria-labelledby="baby-photos-title">
+        <p class="eyebrow">OUR LITTLE CELEBRANT</p>
+        <div class="ornament-divider" aria-hidden="true"><span>✦</span></div>
+        <h2 id="baby-photos-title">A few sweet moments</h2>
+        <div class="baby-photo-grid">
+          <figure class="baby-photo-card">
+            <img src="/images/baby.jpg" alt="Kinri smiling in a blue outfit" loading="lazy" />
+          </figure>
+          <figure class="baby-photo-card">
+            <img src="/images/baby%20pic.jpg" alt="Kinri sleeping peacefully in a blue outfit" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
       <section class="details section" aria-labelledby="details-title">
         <p class="eyebrow">PLEASE JOIN US</p>
         <div class="ornament-divider" aria-hidden="true"><span>✦</span></div>
