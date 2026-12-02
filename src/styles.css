@@ -159,7 +159,10 @@ footer .footer-date { margin-top: 6px; color: #7a8a9b; font-family: "DM Sans", s
   .event-cards { grid-template-columns: 1fr; gap: 12px; margin-top: 28px; }
   .event-card { min-height: 194px; }
   .attire-card { padding-inline: 16px; }
-  .attire-palette { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 18px; }
+  .attire-palette { grid-template-columns: repeat(6, minmax(0, 1fr)); row-gap: 18px; }
+  .attire-color { grid-column: span 2; }
+  .attire-color:nth-child(4) { grid-column: 2 / span 2; }
+  .attire-color:nth-child(5) { grid-column: 4 / span 2; }
   .rsvp::before, .rsvp::after { width: 100px; height: 220px; }
   .rsvp::before { left: -83px; }
   .rsvp::after { right: -83px; }
